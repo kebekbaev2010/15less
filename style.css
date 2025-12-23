@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*псевдакласс hover - когда мы наводим мышку на нее*/
+/*h1:hover{*/
+/*    color: red;*/
+/*    font-size: 45px;*/
+/*}*/
+/*a:active{*/
+/*    color: green;*/
+/*}*/
+/*спевдакласс ACTIVE - при нажатии мышки удержании*/
+/*.link1:visited{*/
+/*    color: orange;*/
+/*}*/
+/*li:not(.item){*/
+/*    color: red;*/
+/*}*/
+/**/
+
+ul{
+    display: flex;
+    margin-top: 150px;
+    justify-content: center;
+    gap: 40px;
+    list-style-type: none;
+}
+
+ul:nth-child(1) > li:nth-child(n +3){
+    color: red;
+}
+ul:nth-child(2) > li:nth-child(2n + 3){
+color: red;
+}
+
+ul:nth-child(3) > li:nth-child(n + 5){
+    color: red;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*li:nth-child(even){*/
+/*    color: red;*/
+
+
+
+/*li:last-child{*/
+/*    color: red;*/
+/*}*/
+
+
+
+/*li:first-child{*/
+/*    color: red;*/
+/*}*/
+/*li:first-of-type{*/
+/*    color: red;*/
+/*}*/
+/*псевдакласс first-child - задаёт стиль первого элемента в группе*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
